@@ -7,7 +7,7 @@ cask "shed" do
   desc "Local-only transcription tool for musicians"
   homepage "https://github.com/willdickerson/shed"
 
-  depends_on macos: :sonoma
+  depends_on macos: :ventura
 
   app "Shed.app"
 
