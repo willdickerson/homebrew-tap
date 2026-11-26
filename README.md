@@ -1,6 +1,6 @@
 # willdickerson/homebrew-tap
 
-Homebrew tap for [Shed](https://github.com/willdickerson/shed).
+Homebrew tap for [Shed](https://willdickerson.github.io/shed/).
 
 ```sh
 brew install --cask --no-quarantine willdickerson/tap/shed
