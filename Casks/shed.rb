@@ -2,10 +2,10 @@ cask "shed" do
   version "1.0.0-beta.9"
   sha256 "6c942cf89232172b1d5c8da0846e283626e2f15d754e5aea95adde7582601da2"
 
-  url "https://github.com/willdickerson/shed/releases/download/v#{version}/Shed-#{version}.dmg"
+  url "https://github.com/willdickerson/shed-releases/releases/download/v#{version}/Shed-#{version}.dmg"
   name "Shed"
   desc "Local-only transcription tool for musicians"
-  homepage "https://github.com/willdickerson/shed"
+  homepage "https://willdickerson.github.io/shed/"
 
   depends_on macos: :ventura
 
