@@ -1,19 +1,19 @@
-cask "shed" do
-  version "1.0.0-beta.10"
-  # shasum -a 256 Shed-1.0.0-beta.10.dmg
-  sha256 "376373f54ed55b37dd7a1295203edb07269b8d5ea3f49039548a2698dc185fa3"
+cask "blue-drag" do
+  version "1.0.0-beta.11"
+  # shasum -a 256 Blue-Drag-1.0.0-beta.11.dmg
+  sha256 "d3c57c8bbfc098b86ef098540aed2d88fc8333b011de6c8fbd6f64d520e828dd"
 
-  url "https://github.com/willdickerson/shed-releases/releases/download/v#{version}/Shed-#{version}.dmg"
-  name "Shed"
-  desc "Local-only transcription tool for musicians"
-  homepage "https://willdickerson.github.io/shed/"
+  url "https://github.com/willdickerson/shed-releases/releases/download/v#{version}/Blue-Drag-#{version}.dmg"
+  name "Blue Drag"
+  desc "Learn music by ear: slow down, loop and save phrases"
+  homepage "https://bluedrag.app/"
 
   # Match (or lower) the project's MACOSX_DEPLOYMENT_TARGET.
   depends_on macos: :ventura
 
   auto_updates true
 
-  app "Shed.app"
+  app "Blue Drag.app"
 
   # yt-dlp and deno are bundled inside the app, so no dependencies are needed.
 
