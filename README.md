@@ -1,9 +1,9 @@
-# willdickerson/homebrew-tap
+# homebrew-tap
 
-Homebrew tap for [Shed](https://willdickerson.github.io/shed/).
+Homebrew tap for [Blue Drag](https://bluedrag.app), a Mac app for learning music by ear.
 
-```sh
-brew install --cask --no-quarantine willdickerson/tap/shed
 ```
-
-`--no-quarantine` is needed while the beta is not yet notarized.
+brew tap willdickerson/tap
+brew trust willdickerson/tap
+brew install --cask blue-drag
+```

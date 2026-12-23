@@ -3,7 +3,7 @@ cask "blue-drag" do
   # shasum -a 256 Blue-Drag-1.0.0-beta.11.dmg
   sha256 "d3c57c8bbfc098b86ef098540aed2d88fc8333b011de6c8fbd6f64d520e828dd"
 
-  url "https://github.com/willdickerson/shed-releases/releases/download/v#{version}/Blue-Drag-#{version}.dmg"
+  url "https://github.com/willdickerson/blue-drag-releases/releases/download/v#{version}/Blue-Drag-#{version}.dmg"
   name "Blue Drag"
   desc "Learn music by ear: slow down, loop and save phrases"
   homepage "https://bluedrag.app/"
