@@ -1,7 +1,7 @@
 cask "blue-drag" do
-  version "1.0.0-beta.11"
-  # shasum -a 256 Blue-Drag-1.0.0-beta.11.dmg
-  sha256 "d3c57c8bbfc098b86ef098540aed2d88fc8333b011de6c8fbd6f64d520e828dd"
+  version "1.0.0"
+  # shasum -a 256 Blue-Drag-1.0.0.dmg
+  sha256 "8f9b9dab2ddbc15d365cbfa0615d0c0f54c70a618125def367170073f6ad33e9"
 
   url "https://github.com/willdickerson/blue-drag-releases/releases/download/v#{version}/Blue-Drag-#{version}.dmg"
   name "Blue Drag"
